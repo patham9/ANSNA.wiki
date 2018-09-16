@@ -1,20 +1,20 @@
 Example: Sequence a b a (each "atomic" SDR's)
 
-1. Event a. comes into the system:
+1. Event ```a.``` comes into the system:
 ---------------------------------
-2. Concept a is created and activated by a, as no concept SDR matches a.
-3. a enters event FIFO of concept a.
-4. Event a is sent to the (other) n highest priority concepts for temporal inference, there are none.
+2. Concept ```a``` is created and activated by ```a```, as no concept SDR matches ```a```.
+3. ```a``` enters event FIFO of concept ```a```.
+4. Event ```a``` is sent to the (other) ```n``` highest priority concepts for temporal inference, there are none.
 
-5. Event b. comes into the system:
+5. Event ```b.``` comes into the system:
 ----------------------------------
-6. Concept b is created and activated by b, as no concept SDR matches b.
-7. b enters event FIFO beliefs of concept b.
-8. Event b is sent to the (other) highest priority concepts for temporal inference, there is a.
-9. Temporal induction between a (all events in the FIFO) and b happens, >creating< "<a =/> b>" with Truth:Induction, SDRSet(Imp,a,Perm(Perm(b))).
-10. <a =/> b> enters pre-conditions beliefs of concept b (and would revise up in there if there would be others of same content).
-11. <a =/> b> enters post-conditions beliefs of concept a (it's sent back, and also here revision would apply).
-12. Temporal intersection between a (all events in the FIFO) and b happens, >deriving< ```(&/,a,b)``` with ```Truth:Intersection``` in ALANN fashion with ```prio=prio(concept a)*truthExp(event b), SDRSet(Seq,a,Perm(b))```
+6. Concept ```b``` is created and activated by ```b```, as no concept SDR matches ```b```.
+7. ```b``` enters event FIFO beliefs of concept ```b```.
+8. Event ```b``` is sent to the (other) highest priority concepts for temporal inference, there is ```a```.
+9. Temporal induction between ```a``` (all events in the FIFO) and ```b``` happens, >creating< ```<a =/> b>``` with ```Truth:Induction```, and ```SDRSet(Imp,a,Perm(Perm(b)))```.
+10. ```<a =/> b>``` enters pre-conditions beliefs of concept ```b``` (and would revise up in there if there would be others of same content).
+11. ```<a =/> b>``` enters post-conditions beliefs of concept ```a``` (it's sent back, and also here revision would apply).
+12. Temporal intersection between ```a``` (all events in the FIFO) and ```b``` happens, >deriving< ```(&/,a,b)``` with ```Truth:Intersection``` in ALANN fashion with ```prio=prio(concept a)*truthExp(event b), SDRSet(Seq,a,Perm(b))```
 
 13. Event ```(&/,a,b).``` is processed from the derivations:
 -----------------------------------------------------
@@ -23,12 +23,12 @@ Example: Sequence a b a (each "atomic" SDR's)
 
 16. Event a comes into the system:
 ---------------------------------
-17. Concept a activated by a, as the concept SDR matches a.
-18. a enters event FIFO beliefs of concept a.
-19. Event a is sent to the (other) n highest priority concepts for temporal inference, a, b, and (&/,a,b) qualify.
+17. Concept a activated by ```a```, as the concept SDR matches ```a```.
+18. ```a``` enters event FIFO beliefs of concept ```a```.
+19. Event ```a``` is sent to the (other) ```n``` highest priority concepts for temporal inference, ```a```, ```b```, and ```(&/,a,b)``` qualify.
 20. Temporal induction and temporal intersection as we already saw.
-21. Event a does inference with all the post-conditions beliefs: (if it would be a goal with all pre-conditions)
-    a. and <a =/> b> derives b. (in ALANN fashion, with prio=prio(concept a)*truthExp(belief <a =/> b>))
+21. Event ```a``` does inference with all the post-conditions beliefs: (if it would be a goal with all pre-conditions)
+    ```a.``` and ```<a =/> b>``` derives ```b.``` (in ALANN fashion, with ```prio=prio(concept a)*truthExp(belief <a =/> b>))```
 
 IMPORTANT NOTE:
 So far this looked like a minimalistic NARS, without Inheritance, and with custom control strategy,
