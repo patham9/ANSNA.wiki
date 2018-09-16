@@ -49,7 +49,7 @@ or if the input is a number, encoding close values to close SDR's (see HTM encod
 Now when we use what we have, we already get a lot for free:
 An event SDRSet(flying,animal,approaching) will automatically be seen as a special case of
 SDRSet(animal,approaching), because the corresponding concept will match the SDR and thus predict similar consequences!
-Note that matching in concepts has to come with a confidence decay equal to asymOverlap though.
+Note that matching in concepts has to come with a confidence decay equal to the ratio of the matched 1-bits though.
 
 Inputting implications is also possible:
 SDRSet(Imp,SDRSet(switch,Perm(on)),Perm(SDRSet(light,Perm(on)))). %1.0;0.9%
