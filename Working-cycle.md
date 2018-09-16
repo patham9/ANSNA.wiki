@@ -39,24 +39,27 @@ But it's actually one-to-many: There might be multiple "concepts" that match a t
 
 Some definitions of above first:
 
+```
 def SDRSet(a,b):
     return [a[i]|b[i] for i in range(term_size)]
 Perm = Permutations(term_size).random_element()
+```
 
 We assumed terms are encoded by random encoders, encoding an input term to a specific random SDR,
-or if the input is a number, encoding close values to close SDR's (see HTM encoders: https://numenta.com/assets/pdf/biological-and-machine-intelligence/BaMI-Encoders.pdf)
+or if the input is a number, encoding close values to close SDR's 
+(see HTM encoders: https://numenta.com/assets/pdf/biological-and-machine-intelligence/BaMI-Encoders.pdf)
 
 Now when we use what we have, we already get a lot for free:
-An event SDRSet(flying,animal,approaching) will automatically be seen as a special case of
+An event ```SDRSet(flying,animal,approaching)``` will automatically be seen as a special case of
 SDRSet(animal,approaching), because the corresponding concept will match the SDR and thus predict similar consequences!
 Note that matching in concepts has to come with a confidence decay equal to the ratio of the matched 1-bits though.
 
 Inputting implications is also possible:
-SDRSet(Imp,SDRSet(switch,Perm(on)),Perm(SDRSet(light,Perm(on)))). %1.0;0.9%
+```SDRSet(Imp,SDRSet(switch,Perm(on)),Perm(SDRSet(light,Perm(on)))). %1.0;0.9%```
 which roughly is the same as the structure:
-{Imp,{switch,(*,on)},(*,{light,(*,on)})}
+```{Imp,{switch,(*,on)},(*,{light,(*,on)})}```
 which will be interpreted as the NAL statement:
-<<switch --> [on]> =/> <light --> [on]>>.
+```<<switch --> [on]> =/> <light --> [on]>>.```
 by ANSNA.
 
 Parametrization matters though:
