@@ -51,7 +51,7 @@ or if the input is a number, encoding close values to close SDR's
 Now when we use what we have, we already get a lot for free:
 An event ```SDRSet(flying,animal,approaching)``` will automatically be seen as a special case of
 ```SDRSet(animal,approaching)```, because the corresponding concept will match the SDR and thus predict similar consequences!
-Note that matching in concepts has to come with a confidence decay equal to the ratio of the matched 1-bits though.
+Note that derivations, that came from matching tasks to concepts has to come with a truth "penalty" for the task's truth value, corresponding to how well ```SDRSet(flying,animal,approaching)``` can stand for ```SDRSet(animal,approaching)```, as the former was used as the latter. See https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value
 
 Inputting implications is also possible:
 ```SDRSet(Imp,SDRSet(switch,Perm(on)),Perm(SDRSet(light,Perm(on)))). %1.0;0.9%```
