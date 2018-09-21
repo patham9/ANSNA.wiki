@@ -17,7 +17,7 @@ Given that, we can define the set of positive evidence as: ```E_p:={i | P_i=S_i=
 With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be defined as a tuple ```T_match=(f_match,c_match)``` with ```f_match:=|E_p|/|E_total|``` and ```c_match:=|E_total|/(|E_total|+1)```.
 
 
-If the incoming task S. has truth value T_s, to apply the penalty of "treating it as P", the truth value of ```S_matched``` becomes ```deduction(T_match,T_s)```, which will then be used in the inference rule within the concept for deriving further tasks.
+If the incoming task S has truth value T_s, to apply the penalty of "treating it as P", the truth value of ```S_matched``` becomes ```deduction(T_match,T_s)```, which will then be used in the inference rule within the concept for deriving further tasks.
 
 In NARS this can be seen directly by this case:
 ```
