@@ -25,7 +25,7 @@ In NARS this can be seen directly by this case:
 <P --> (relation,_,SpecificOthers)>.
 //S is a special case of P
 <S --> P>.
-|- 
+|- Deduction
 //S is in a relation with the same specific other things
 <S --> (relation,_,SpecificOthers)>.
 ```
