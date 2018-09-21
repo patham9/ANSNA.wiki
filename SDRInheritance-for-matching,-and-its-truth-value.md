@@ -13,7 +13,7 @@ By the definition of truth value, we know that a case of positive evidence for `
 something is in the intension of ```S``` and in the intension of ```P```.
 This can be a certain term related to bit 5 being a 1-bit, like (/,_,1_at,{5}) is.
 We also know, that a case of negative evidence would be an element in the intension of P, that is not in the intension of S. 
-Given that, we can define the set of positive evidence as: ```E_p:={i | P_i=S_i=1}``` and the set of negative evidence as: ```E_n:={i | P_i=1 and S_i=0}```.
+Given that, and knowing that each bit-related statement has the same confidence and frequency 1 or 0, we can define the set of positive evidence as: ```E_p:={i | P_i=S_i=1}``` and the set of negative evidence as: ```E_n:={i | P_i=1 and S_i=0}```.
 With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be defined as a tuple ```T_match=(f_match,c_match)``` with ```f_match:=|E_p|/|E_total|``` and ```c_match:=|E_total|/(|E_total|+1)```.
 
 
