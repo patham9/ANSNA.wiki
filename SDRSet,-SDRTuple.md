@@ -1,6 +1,8 @@
 A SDR is a large bit-vector with most bits being zero.
 With a,b being SDR's:
+
 SDRSet(a,b) is defined as bitwise_union(a,b).
+
 SDRTuple(a,b) is represented as Perm(a) bitwise_xor b 
 
 References:
