@@ -1,4 +1,4 @@
-In https://github.com/patham9/ANSNA/wiki/Working-cycle it was mentioned that a task can match to multiple concepts with a truth value ```penalty``` according to the match. Here are the details behind that: 
+In https://github.com/patham9/ANSNA/wiki/Working-cycle it was mentioned that a task can match to multiple concepts with a truth value "penalty" according to the match. Here are the details behind that: 
 
 Let ```S``` and ```P``` be a SDR.
 We want that ```S``` can be said to be a special case of ```P```, or can stand for ```P```, denoted by ```S --> P```, if most of the bits in ```P``` also occur in ```S```, but not necessarily vice versa.
