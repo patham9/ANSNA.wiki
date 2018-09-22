@@ -1,3 +1,5 @@
+![ANSNA overview](https://user-images.githubusercontent.com/8284677/45917784-a3d06100-be4a-11e8-8adc-7fbe41063b72.png)
+
 Example: Sequence a b a (each "atomic" SDR's)
 To get a better idea of what goes on in the background, we will treat the event's SDR's as NARS-like term ID's to make the example easier to follow. That is, because in ANSNA matching of events to concepts is not true/false, "match" or "no match", instead multiple concepts can potentially match the event with reasonable overlap, as explained in more detail after the example.
 
