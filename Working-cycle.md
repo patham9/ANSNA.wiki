@@ -1,5 +1,3 @@
-![ANSNA Overview](https://user-images.githubusercontent.com/8284677/45918046-ce241d80-be4e-11e8-885f-42fc0fbcd077.png)
-
 Example: Sequence a b a (each "atomic" SDR's)
 To get a better idea of what goes on in the background, we will treat the event's SDR's as NARS-like term ID's to make the example easier to follow. That is, because in ANSNA matching of events to concepts is not true/false, "match" or "no match", instead multiple concepts can potentially match the event with reasonable overlap, as explained in more detail after the example.
 
@@ -14,7 +12,7 @@ To get a better idea of what goes on in the background, we will treat the event'
 6. Concept ```b``` is created and activated by ```b```, as no concept SDR matches ```b```.
 7. ```b``` enters event FIFO beliefs of concept ```b```.
 8. Event ```b``` is sent to the (other) highest priority concepts for temporal inference, there is ```a```.
-9. Temporal induction between ```a``` (all events in the FIFO) and ```b``` happens, >creating< ```<a =/> b>``` with ```Truth:Induction```, and ```SDRSet(Imp,SDRTuple(a,b))```. (see https://github.com/patham9/ANSNA/wiki/SDRSet,-SDRTuple)
+9. Temporal induction between ```a``` (all events in the FIFO) and ```b``` happens, >creating< ```<a =/> b>``` with ```Truth:Induction```, and ```SDRSet(Imp,SDRTuple(a,b))```. (see https://github.com/patham9/ANSNA/wiki/Input)
 10. ```<a =/> b>``` enters pre-conditions beliefs of concept ```b``` (and would revise up in there if there would be others of same content).
 11. ```<a =/> b>``` enters post-conditions beliefs of concept ```a``` (it's sent back, and also here revision would apply).
 12. Temporal intersection between ```a``` (all events in the FIFO) and ```b``` happens, >deriving< ```(&/,a,b)``` with ```Truth:Intersection``` in ALANN fashion with ```prio=prio(concept a)*truthExp(event b), SDRSet(Imp,SDRTuple(a,b))```
