@@ -4,6 +4,8 @@ Input: https://github.com/patham9/ANSNA/wiki/Input
 
 Attention buffer: A fixed-size priority queue, ordering tasks according to their **Attention Value**.
 
+Concepts: Containers named by SDR's.
+
 Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Working-cycle
 
 Action: A fixed procedure triggered by the derivation of a goal of high desire value that got processed in its concept.
