@@ -4,7 +4,7 @@
 
 **Attention buffer**: A fixed-size priority queue, ordering tasks according to their **Attention Value**.
 
-**Concepts**: A fixed-size priority queue, ordering containers named by SDR's according to their **Attention Value**.
+**Concepts**: A fixed-size priority queue, ordering concepts, named by SDR's according to their **Attention Value**.
 
 Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Working-cycle
 
