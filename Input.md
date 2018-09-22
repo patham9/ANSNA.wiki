@@ -1,3 +1,5 @@
+Each input **Task ** consists of a **SDR ** with an assigned default **NAL truth value (f,c)** that represents an elementary unit of evidental support, and some default **Attention Value**.
+
 A SDR is a large bit-vector with most bits being zero.
 With a,b being SDR's:
 
