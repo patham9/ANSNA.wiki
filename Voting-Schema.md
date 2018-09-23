@@ -7,7 +7,7 @@ for every concept in the system's memory. So somehow we want to try only these t
 The voting schema allows for this, comparing only these SDR's that have overlapping 1-bits, and keeping track of the best result: (rough sketch, the Wiki page will be improved)
 
 Imagine there is concept a=00010 concept b=01010 and concept c=00101.  
-From the creation of these concepts, the voting table array got updated to: 
+From the creation of these concepts in memory, the voting table array got updated to: 
 
 - bit[1]={}
 - bit[2]={b}
