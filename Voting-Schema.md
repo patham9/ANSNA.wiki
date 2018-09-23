@@ -19,6 +19,6 @@ Now when task with SDR 01110 comes into the system (derived or input)
 we iterate through all the bits, and keep track of the counts of the concepts that have a 1-bit there:
 resulting in the following result: 
 
-{(b,2),(c,1),(a,1)}
+- {(b,2),(c,1),(a,1)}
 
 b is the best match, its 1-bits were matched by 2 of the 1-bits by of the task, bit[2], bit[4].
