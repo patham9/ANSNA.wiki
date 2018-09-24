@@ -1,4 +1,7 @@
-![System Overview](https://user-images.githubusercontent.com/8284677/45918046-ce241d80-be4e-11e8-885f-42fc0fbcd077.png)
+![ANSNA Overview](https://user-images.githubusercontent.com/8284677/45949897-837be000-bfcb-11e8-87e6-4358bc9e68ae.png)
+
+The system performs atomic operation steps, under attentional control, to compose and decompose sequences.
+
 
 **Input**: https://github.com/patham9/ANSNA/wiki/Input
 
