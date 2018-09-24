@@ -1,7 +1,8 @@
 ![ANSNA Overview](https://user-images.githubusercontent.com/8284677/45949897-837be000-bfcb-11e8-87e6-4358bc9e68ae.png)
 
-The system performs atomic operation steps, under attentional control, to compose and decompose sequences.
+The system performs sequence formation steps, under attentional control, which then become concepts. These concepts try to predict other sequences based on the observation of its own sequence: For instance, concept **a** becomes a predictor for event **b**, so that after repeatedly observing **ab*, concept **a** will predict the occurrence of **b** after the observation of **a**, based on the within concept **a**, by Induction and Revision built hypothesis ***a =/> b***. This can be seen as some kind of **Inference**. The sequences (with 1-ary sequences as special case), are however not terms like in OpenNARS, instead they are represented as a Sparse Distributed Representations (SDR). This allows the system to see new sequences as a special case of others with little resource effort, leading to the creation and usage of a taxonomy within the memory, almost for free.
 
+Since events can be goals, the knowledge ***a =/> b*** can also be used backwards by the concept, to generate goal **a!** based on goal **b!** as a form of Deduction.
 
 **Input**: https://github.com/patham9/ANSNA/wiki/Input
 
