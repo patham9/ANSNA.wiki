@@ -3,7 +3,9 @@ The event then interacts with the events within the concepts, and also gets adde
 Additionally, a sequence (&/,a,b) leads to the formation of hypothesis ***a =/> b*** which enters the postcondition belief table of **a** and precondition belief table of **b**.
 The processed event also interacts with this pre- and post-condition beliefs of the matched concepts to derive predictions and explanation events.
 
-Example: Sequence a b a (each "atomic" SDR's)
+Example, in detail: 
+
+Sequence a b a (each "atomic" SDR's)
 To get a better idea of what goes on in the background, we will treat the event's SDR's as NARS-like term ID's to make the example easier to follow. That is, because in ANSNA matching of events to concepts is not true/false, "match" or "no match", instead multiple concepts can potentially match the event with reasonable overlap, as explained in more detail after the example.
 
 1. Event ```a.``` comes into the system:
