@@ -1,3 +1,8 @@
+The general picture: Input events and derived events get processed: a concept will be created for them, and they match the best asymmetrically matched concept available (Event with SDR [1,0,1,0,1] fully asymmetrically matches concept SDR [1,0,1,0,0], but not vice versa).
+The event then interacts with the events within the concepts, and also gets added to them. The goal of that interaction is to create new temporal sequences that are themselves events to be processed.
+Additionally, a sequence (&/,a,b) leads to the formation of hypothesis ***a =/> b*** which enters the postcondition belief table of **a** and precondition belief table of **b**.
+The processed event also interacts with this pre- and post-condition beliefs of the matched concepts to derive predictions and explanation events.
+
 Example: Sequence a b a (each "atomic" SDR's)
 To get a better idea of what goes on in the background, we will treat the event's SDR's as NARS-like term ID's to make the example easier to follow. That is, because in ANSNA matching of events to concepts is not true/false, "match" or "no match", instead multiple concepts can potentially match the event with reasonable overlap, as explained in more detail after the example.
 
