@@ -5,7 +5,7 @@ With a,b being SDR's:
 
 - SDRSet(a,b) is defined as bitwise_union(a,b).
 
-- SDRTuple(a,b) is represented as Perm(a) bitwise_xor b 
+- SDRTuple(a,b) is represented as PermS(a) bitwise_xor PermP(b) 
 
 References:
 Hyperdimensional Computing: An Introduction to Computing in Distributed Representation with High-Dimensional
