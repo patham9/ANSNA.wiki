@@ -13,3 +13,11 @@ Nothing execution is allowed to happen.
 
 A detail: Only revise with the first FIFO element if the evidental base does not overlap, and additionally, if the occurrence time distance is small enough (say 100ms). This makes sure that the evidental bases don't fill up because of revising with events that don't contribute much because they occur at a distant time. So revision does not consider the events that are not about the current moment, which after all is the moment in which the decision to execute has to be made (in case of operation goal events).
 
+The same can happen in the event FIFO,
+this make sure that two conflicting sensory signals.
+```
+a. %0.3%
+a. %0.7%
+```
+that happen concurrently, will be merged.
+
