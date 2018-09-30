@@ -1,0 +1,15 @@
+To resolve goal conflicts in respect to the current moment, in the goal event FIFO revision with the first FIFO element has to happen, the result of that revision will then be pushed as the first element of the FIFO.
+
+This allows to resolve goal conflicts like in the following OpenNARS example:
+```
+//some eternal knowledge of how to achieve the goal
+<(&/,pick({SELF},1)) =/> <g --> G>>.
+//suddenly some other reason (derived or input) why the action should not the taken
+(&/,pick({SELF},1))! :|: %0.0%
+//wanting to achieve the goal
+<g --> G>! :|:
+```
+Nothing execution is allowed to happen.
+
+A detail: Only revise with the first FIFO element if the evidental base does not overlap, and additionally, if the occurrence time distance is small enough (say 100ms). This makes sure that the evidental bases don't fill up because of revising with events that don't contribute much because they occur at a distant time. So revision does not consider the events that are not about the current moment, which after all is the moment in which the decision to execute has to be made (in case of operation goal events).
+
