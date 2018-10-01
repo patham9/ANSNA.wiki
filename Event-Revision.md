@@ -15,8 +15,8 @@ A detail: Only revise with the closest FIFO element if the evidental base does n
 
 To be consistent, the revision can also happen in the event FIFO, this make sure that two conflicting sensory signals
 ```
-a. %0.3%
-a. %0.7%
+a. :|: %0.3%
+a. :|: %0.7%
 ```
 that happen concurrently, will be merged.
 
