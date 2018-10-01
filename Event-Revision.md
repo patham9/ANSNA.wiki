@@ -1,4 +1,4 @@
-To resolve goal conflicts in respect to the current moment, in the goal event FIFO revision with the highest confident element when projected to the goal occurrence time has to happen, the result will then be pushed to the first FIFO position.
+To resolve goal conflicts in respect to the current moment, in the goal event FIFO revision with the highest confident element when projected to the goal occurrence time has to happen, the result will then be pushed to the first FIFO position, whereby the position we took the highest confident element out from, will be emptied.
 
 This allows to resolve goal conflicts like in the following OpenNARS example:
 ```
