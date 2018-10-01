@@ -1,4 +1,4 @@
-To resolve goal conflicts in respect to the current moment, in the goal event FIFOs revision with the closest in time FIFO element has to happen, the result will then replace that element at the specific FIFO position.
+To resolve goal conflicts in respect to the current moment, in the goal event FIFO revision with the highest confident element when projected to the goal occurrence time has to happen, the result will then be pushed to the first FIFO position.
 
 This allows to resolve goal conflicts like in the following OpenNARS example:
 ```
@@ -20,4 +20,4 @@ a. %0.7%
 ```
 that happen concurrently, will be merged.
 
-Also: The event does not get back into attention buffer, only the revised result does.
+Also: The event does not get back into attention buffer when revision happens, but the revised result does.
