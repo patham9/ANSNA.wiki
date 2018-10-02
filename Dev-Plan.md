@@ -1,0 +1,17 @@
+A lot already has been implemented, including:
+
+- SDR's and all necessary utility functions for encoding compound terms in SDR's.
+- Events and implications.
+- Event FIFO's with revision ability for goal conflict and sensory value conflict resolution.
+- Inference rules.
+- Voting schema
+- Priority queue for attention.
+
+left to do is:
+
+- OpenNARS style belief tables for pre- and post-condition implications, ranked by truth expectation.
+- tagging events with operations (SDR_Union) to learn and execute procedure learning.
+- completing ALANN control cycle as described in https://github.com/patham9/ANSNA/wiki/Working-cycle
+- making sure the entire picture is complete: https://github.com/patham9/ANSNA/wiki/System-Overview
+- resolving the remaining issues and making it run
+- showing what ANSNA can do that other systems cannot! :)
