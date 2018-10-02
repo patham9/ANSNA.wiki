@@ -19,13 +19,13 @@ With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be 
 
 If the incoming task S has truth value T_s, to apply the penalty of "treating it as P", the truth value of ```S_matched``` becomes ```deduction(T_match,T_s)```, which will then be used in the inference rule within the concept for deriving further tasks.
 
-In NARS this can be seen directly by this case:
+This is motivated by the case:
 ```
-//P is in a relation with specific other things
-<P --> (relation,_,SpecificOthers)>.
+//P is in a relation with X
+<P --> (/,derives,_,X)>.
 //S is a special case of P
 <S --> P>.
 |- Deduction
-//S is in a relation with the same specific other things
-<S --> (relation,_,SpecificOthers)>.
+//S is in a relation with X
+<S --> (/,derives,_,X)>.
 ```
