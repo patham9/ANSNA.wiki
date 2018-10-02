@@ -21,11 +21,11 @@ If the incoming task S has truth value T_s, to apply the penalty of "treating it
 
 This is motivated by the case:
 ```
-//P is in a relation with X
+//P is allowed to lead to the derivation of X
 <P --> (/,derives,_,X)>.
 //S is a special case of P
 <S --> P>.
 |- Deduction
-//S is in a relation with X
+//S is allowed to lead to the derivation of X
 <S --> (/,derives,_,X)>.
 ```
