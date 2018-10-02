@@ -1,6 +1,6 @@
 A lot already has been implemented, including:
 
-- SDR's and all necessary utility functions for encoding compound terms in SDR's.
+- SDR's and all necessary utility functions for encoding compound terms in SDR's using SDR magic.
 - Events and implications.
 - Event FIFO's with revision ability for goal conflict and sensory value conflict resolution.
 - All the truth functions
