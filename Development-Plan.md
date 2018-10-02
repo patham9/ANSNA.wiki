@@ -16,6 +16,7 @@ left to do is:
 
 - OpenNARS style belief tables for pre- and post-condition implications, ranked by truth expectation.
 - tagging events with operations (SDR_Union) to learn and execute procedure learning.
+- decision making rule (same as in OpenNARS): generate revised goal if possible, if not (overlap or it was the first in the table), for operation goals, check if above decision threshold, if yes execute the operation goal's associated C function.
 - completing ALANN control cycle as described in https://github.com/patham9/ANSNA/wiki/Working-cycle
 - making sure the entire picture is complete: https://github.com/patham9/ANSNA/wiki/System-Overview
 - resolving the remaining issues and making it run
