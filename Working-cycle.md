@@ -1,7 +1,7 @@
 The general picture: Input events and derived events get processed: a concept will be created for them, and they match the best asymmetrically matched concept available (Event with SDR [1,0,1,0,1] fully asymmetrically matches concept SDR [1,0,1,0,0], but not vice versa).
 The event then interacts with the events within the concepts, and also gets added to them. The goal of that interaction is to create new temporal sequences that are themselves events to be processed.
-Additionally, a sequence (&/,a,b) leads to the formation of hypothesis ***a =/> b*** which enters the postcondition belief table of **a** and precondition belief table of **b**.
-The processed event also interacts with this pre- and post-condition beliefs of the matched concepts to derive predictions and explanation events.
+Additionally, a sequence (&/,a,b) leads to the formation of hypothesis ***a =/> b*** which enters the postcondition implication table of **a** and precondition implication table of **b**.
+The processed event also interacts with this pre- and post-condition implications of the matched concepts to derive predictions and explanation events.
 
 Example, in detail: 
 
@@ -20,8 +20,8 @@ To get a better idea of what goes on in the background, we will treat the event'
 7. ```b``` enters event FIFO beliefs of concept ```b```.
 8. Event ```b``` is sent to the (other) highest priority concepts for temporal inference, there is ```a```.
 9. Temporal induction between ```a``` (all events in the FIFO) and ```b``` happens, >creating< ```<a =/> b>``` with ```Truth:Induction```, and ```SDRSet(Imp,SDRTuple(a,b))```. (see https://github.com/patham9/ANSNA/wiki/Input)
-10. ```<a =/> b>``` enters pre-conditions beliefs of concept ```b``` (and would revise up in there if there would be others of same content).
-11. ```<a =/> b>``` enters post-conditions beliefs of concept ```a``` (it's sent back, and also here revision would apply).
+10. ```<a =/> b>``` enters pre-conditions implications of concept ```b``` (and would revise up in there if there would be others of same content).
+11. ```<a =/> b>``` enters post-conditions implications of concept ```a``` (it's sent back, and also here revision would apply).
 12. Temporal intersection between ```a``` (all events in the FIFO) and ```b``` happens, >deriving< ```(&/,a,b)``` with ```Truth:Intersection``` in ALANN fashion with ```prio=prio(concept a)*truthExp(event b), SDRSet(Imp,SDRTuple(a,b))```
 
 13. Event ```(&/,a,b).``` is processed from the derivations:
@@ -35,8 +35,8 @@ To get a better idea of what goes on in the background, we will treat the event'
 18. ```a``` enters event FIFO beliefs of concept ```a```.
 19. Event ```a``` is sent to the (other) ```n``` highest priority concepts for temporal inference, ```a```, ```b```, and ```(&/,a,b)``` qualify.
 20. Temporal induction and temporal intersection as we already saw.
-21. Event ```a``` does inference with all the post-conditions beliefs: (if it would be a goal with all pre-conditions)
-    ```a.``` and ```<a =/> b>``` derives ```b.``` (in ALANN fashion, with ```prio=prio(concept a)*truthExp(belief <a =/> b>))```
+21. Event ```a``` does inference with all the post-conditions implications: (if it would be a goal with all pre-conditions)
+    ```a.``` and ```<a =/> b>``` derives ```b.``` (in ALANN fashion, with ```prio=prio(concept a)*truthExp(implication <a =/> b>))```
 
 IMPORTANT NOTE:
 So far this looked like a minimalistic NARS, without Inheritance, and with custom control strategy,
