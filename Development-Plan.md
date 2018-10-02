@@ -24,4 +24,4 @@ left to do is:
 
 Expected capability: 
 - Dealing with rich sensorimotor experience, much more than OpenNARS could handle.
-- Effective sensorimotor learning, applicable for real autonomous systems.
+- Effective conceptual sensorimotor learning, applicable for real autonomous systems.
