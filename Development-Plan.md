@@ -3,9 +3,11 @@ A lot already has been implemented, including:
 - SDR's and all necessary utility functions for encoding compound terms in SDR's.
 - Events and implications.
 - Event FIFO's with revision ability for goal conflict and sensory value conflict resolution.
+- All the truth functions
 - Inference rules.
 - Voting schema
 - Priority queue for attention.
+- Attention-related functions in ALANN spirit.
 
 left to do is:
 
