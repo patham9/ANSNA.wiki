@@ -40,8 +40,8 @@ To get a better idea of what goes on in the background, we will treat the event'
 
 IMPORTANT NOTE:
 So far this looked like a minimalistic NARS, without Inheritance, and with custom control strategy,
-where each event(task) knows what concept to activate, .
-But it's actually one-to-many: There might be multiple "concepts" that match a tasks SDR!
+where each event knows what concept to activate, .
+But it's actually one-to-many: There might be multiple "concepts" that match an event's SDR!
 
 Some definitions of above first:
 
@@ -58,8 +58,8 @@ or if the input is a number, encoding close values to close SDR's
 Now when we use what we have, we already get a lot for free:
 An event ```SDRSet(flying,animal,approaching)``` will automatically be seen as a special case of
 ```SDRSet(animal,approaching)```, because the corresponding concept will match the SDR and thus predict similar consequences!
-Note that derivations, that came from matching tasks to concepts has to come with a truth "penalty" for the task's truth value, corresponding to how well ```SDRSet(flying,animal,approaching)``` can stand for ```SDRSet(animal,approaching)```, as the former was used as the latter. See https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value
+Note that derivations, that came from matching events to concepts has to come with a truth "penalty" for the event's truth value, corresponding to how well ```SDRSet(flying,animal,approaching)``` can stand for ```SDRSet(animal,approaching)```, as the former was used as the latter. See https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value
 
 Parametrization matters though:
-Clearly only the best matches should receive a task with a given SDR, as it would be too expensive to not consider the SDR/term structure.
+Clearly only the best matches should receive an eventwith a given SDR, as it would be too expensive to not consider the SDR/term structure.
 On the other hand: Even if a SDR was matched, we still want the new one to be conceptualized (as a low priority concept), probably not if the match was almost perfect though.
