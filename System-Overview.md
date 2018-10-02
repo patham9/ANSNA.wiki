@@ -5,7 +5,7 @@ Since events can be goals, the knowledge ***a =/> b*** can also be used backward
 
 **Input**: https://github.com/patham9/ANSNA/wiki/Input
 
-**Attention buffer**: A fixed-size priority queue, ordering tasks according to their **Attention Value**.
+**Attention buffer**: A fixed-size priority queue, ordering events according to their **Attention Value**.
 
 **Concepts**: A fixed-size priority queue, ordering concepts, named by SDR's according to their **Attention Value**.
 
@@ -16,23 +16,24 @@ Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Working-cyc
 **Inference**:
 ```
 Revision:
-{Precondition or Postcondition belief a., Precondition or Postcondition belief a.} |- 
- Precondition or Postcondition belief a.
+{Event a., Event a.} |- Event a.
+{Event a!, Event a!} |- Event a!
+{Implication <a =/> b>., Implication <a =/> b>.} |- Implication <a =/> b>.
 
 Deduction:
-{Event task a., Postcondition belief <a =/> b>.} |- Derived event task b.
-{Event task b!, Precondition belief <a =/> b>.} |- Derived event task a!
+{Event a., Implicatiom <a =/> b>.} |- Event b.
+{Event b!, Implication <a =/> b>.} |- Event a!
 SDRMatch (https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value)
 
 Induction:
-{Event task a., Event belief b.} |- Precondition and Postcondition belief <a =/> c>.
+{Event a., Event b.} |- Implication <a =/> b>.
 
 Abduction:
-{Event task b., Precondition belief <a =/> b>.} |- Derived event task a.
-{Event task a!, Precondition belief <a =/> b>.} |- Derived event task b!
+{Event b., Implication <a =/> b>.} |- Event a.
+{Event a!, Implication <a =/> b>.} |- Event b!
 
 Intersection:
-{Event task a., Event belief b.} |- Derived event task (&/,a,b).
+{Event a., Event b.} |- Event (&/,a,b).
 
 
 ```
