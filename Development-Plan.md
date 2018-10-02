@@ -8,6 +8,9 @@ A lot already has been implemented, including:
 - Voting schema
 - Priority queue for attention.
 - Attention-related functions in ALANN spirit.
+- Basic SDR encoders for terms and numbers
+- Stamp for checking evidental base overlap to avoid cyclic reasoning
+- Concept containers, all stored in statically allocated memory
 
 left to do is:
 
