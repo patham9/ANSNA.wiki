@@ -21,3 +21,7 @@ left to do is:
 - making sure the entire picture is complete: https://github.com/patham9/ANSNA/wiki/System-Overview
 - resolving the remaining issues and making it run
 - showing what ANSNA can do that other systems cannot! :)
+
+Expected capability: 
+- Dealing with rich sensorimotor experience, much more than OpenNARS could handle.
+- Effective sensorimotor learning, applicable for real autonomous systems.
