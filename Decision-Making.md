@@ -1,3 +1,5 @@
+# Operations
+
 Operations are a (SDR, Procedure) tuple, where Procedure is a procedure without arguments, expected to finish in constant time.
 They are registered using ANSNA_RegisterOperation(SDR *sdr, Procedure procedure);
 
