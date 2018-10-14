@@ -5,8 +5,8 @@ They are registered using **ANSNA_RegisterOperation(SDR sdr, Procedure procedure
 
 # Decision Making Rule
 
-1. When a goal event gets taken out from the attention buffer, the event gets matched to the closest concept, and, sometimes, triggers a revision in the goal_event FIFO.
-2. The goal event, or instead the revised one in case that revision happened, now gets matched to the existing operations **(Op_SDR_i, Procedure_i)** asymmetrically, and the truth value of the event will be revised with the match, and then projected to the current moment. If the resulting truth value is above **DECISION_THRESHOLD**, the corresponding **Procedure_i** gets called.
+1. When a goal event gets taken out from the attention buffer, the event gets matched to the closest concept, and, sometimes, triggers a revision in the **goal_event** FIFO.
+2. The goal event, or instead the revised one in case that revision happened, now gets matched to the existing operations **(Op_SDR_i, Procedure_i)** asymmetrically, and the truth value of the event will be revised with the match, and then projected to the current moment, leading to **TruthResult_1**. So in OpenNARS terms, the event processed in concept **a** would be interpreted as some kind of **(&/,a,op())!**. Now we go through the **belief_event** FIFO of **a**, take the item **b** with the highest confidence in regard to the current time (using projection), and calculate **TruthResult_2=Deduction(Truth_Result_1, Truth(b))**. If this truth value is above **DECISION_THRESHOLD**, the corresponding **Procedure_i** gets called.
 
 # Procedure Learning
 
