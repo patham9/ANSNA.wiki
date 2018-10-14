@@ -1,4 +1,6 @@
-Attention includes relative forgetting functions, being
+Attention is mostly following Tony Lofthouse's ALANN control model.
+
+It includes relative forgetting functions, being
 Attention_forgetEvent: Forget an event, the more the longer it wasn't selected anymore.
 Attention_forgetConcept: Forget a concept, the more the longer it wasn't selected anymore.
 
