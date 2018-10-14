@@ -12,7 +12,8 @@ usefulnessToNormalize = useCount / age
 usefulness = usefulnessToNormalize / (usefulnessToNormalize + 1.0);
 ```
 
-as well as: 
+as well as neural-network-motivated activation spreading functions: 
+
 **Attention_activateConcept**: Activates a concept because an event was matched to it, proportional to the priority of the event. The idea here is that the concept sums up the appearing event priorities.
 
 **Attention_deriveEvent**: The derived event gets higher priority if the for the derivation used concept had a high priority (the derivation was contextually relevant), and also gets higher priority if the truth expectation of the for the derivation used belief (an belief event of belief_event FIFO, or an Implication from a pre- or post-condition table) was high (the synapse had high strength). 
