@@ -3,8 +3,6 @@
 Operations are a (SDR, Procedure) tuple, where Procedure is a procedure without arguments, expected to finish in constant time.
 They are registered using ANSNA_RegisterOperation(SDR *sdr, Procedure procedure);
 
-There are two key concerns:
-
 # Decision Making Rule
 
 1. When a goal event gets taken out from the attention buffer, the event gets matched to the closest concept, and, sometimes, triggers a revision in the goal_event FIFO.
