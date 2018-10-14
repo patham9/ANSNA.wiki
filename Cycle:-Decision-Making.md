@@ -1,12 +1,12 @@
 # Operations
 
-Operations are a **(SDR, Procedure)** tuple, where Procedure is a procedure without arguments, expected to finish in constant time.
-They are registered using **ANSNA_RegisterOperation(SDR sdr, Procedure procedure)** method.
+Operations are a **(SDR, Action)** tuple, Action is a procedure without arguments, expected to finish in constant time.
+They are registered using **ANSNA_RegisterOperation(SDR sdr, Action procedure)** method.
 
 # Decision Making Rule
 
 1. When a goal event gets taken out from the attention buffer, the event gets matched to the closest concept, and, sometimes, triggers a revision in the **goal_event** FIFO.
-2. The goal event, or instead the revised one in case that revision happened, now gets matched to the existing operations **(Op_SDR_i, Procedure_i)** asymmetrically, and the truth value of the event will be revised with the match, and then projected to the current moment, leading to **TruthResult_1**. So in OpenNARS terms, the event processed in concept **a** would be interpreted as some kind of **(&/,a,op())!**. Now we go through the **belief_event** FIFO of **a**, take the item **b** with the highest confidence in regard to the current time (using projection), and calculate **TruthResult_2=Deduction(Truth_Result_1, Truth(b))**. If this truth value is above **DECISION_THRESHOLD**, the corresponding **Procedure_i** gets called.
+2. The goal event, or instead the revised one in case that revision happened, now gets matched to the existing operations **(Op_SDR_i, Procedure_i)** asymmetrically, and the truth value of the event will be revised with the match, and then projected to the current moment, leading to **TruthResult_1**. So in OpenNARS terms, the event processed in concept **a** would be interpreted as some kind of **(&/,a,op())!**. Now we go through the **belief_event** FIFO of **a**, take the item **b** with the highest confidence in regard to the current time (using projection), and calculate **TruthResult_2=Deduction(Truth_Result_1, Truth(b))**. If this truth value is above **DECISION_THRESHOLD**, the corresponding action **Procedure_i** gets called.
 
 # Procedure Learning
 
