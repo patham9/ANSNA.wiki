@@ -6,13 +6,13 @@ The system performs sequence formation steps, under attentional control, which t
 
 Since events can be goals, the knowledge ***a =/> b*** can also be used backwards by the concept, to generate goal **a!** based on goal **b!** as a form of Deduction. For this purpose, **a =/> b** is also going back to **b**, which makes the green links in the diagram look special.
 
-**Input**: https://github.com/patham9/ANSNA/wiki/Input
+**Input**: https://github.com/patham9/ANSNA/wiki/SDR:-Input
 
 **Attention buffer**: A fixed-size priority queue, ordering events according to their **Attention Value**.
 
 **Concepts**: A fixed-size priority queue, ordering concepts, named by SDR's according to their **Attention Value**.
 
-Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Working-cycle
+Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Cycle:-The-operating-cycle
 
 **Action**: A fixed procedure triggered by the derivation of a goal of high desire value that got processed in its concept.
 
