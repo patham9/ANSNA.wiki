@@ -13,11 +13,9 @@ A lot already has been implemented, including:
 - Concept containers, all stored in statically allocated memory
 - OpenNARS style belief tables for pre- and post-condition implications, ranked by truth expectation.
 - ALANN control cycle as described in https://github.com/patham9/ANSNA/wiki/Working-cycle
-
-left to do is:
 - tagging events with operations (SDR_Union) to learn and execute procedure knowledge.
 - decision making rule (same as in OpenNARS): generate revised goal if possible, if not (overlap or it was the first in the table), for operation goals, check if above decision threshold, if yes execute the operation goal's associated C function.
-
+left to do is:
 - making sure the entire picture is complete: https://github.com/patham9/ANSNA/wiki/System-Overview
 - resolving the remaining issues and making it run
 - showing what ANSNA can do that other systems cannot! :)
