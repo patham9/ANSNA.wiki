@@ -7,4 +7,4 @@ where **u=Truth_Expectation(SDR_Inheritance(e,c))**
 If the counter is 0 or smaller, the corresponding concept SDR's bit will be 0, else 1.
 
 
-To implement this, another part of ANSNA needs to change: So far implications were represented as **SDRTuple(a,b)**. Since with conceptual interpolation **a** can now change for post-condition implications (and b for pre-condition implications), in the future post-condition implications will store the SDR **b**, while pre-condition implications will store **a** as SDR. The detachment rules SDR assignment will be adjusted accordingly.
+To implement this, another part of ANSNA needs to change: So far implications were represented as **SDRTuple(a,b)**. Since with conceptual interpolation **a** can now change for post-condition implications (and b for pre-condition implications), in the future post-condition implications will store the SDR **b**, while pre-condition implications will store **a** as SDR. The detachment rule's SDR assignment will be adjusted accordingly.
