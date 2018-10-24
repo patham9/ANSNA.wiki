@@ -6,4 +6,4 @@ Each 1-bit of the matched event increases the corresponding counter by **1*u**, 
 where **u=Truth_Expectation(SDR_Inheritance(e,c))**
 If the counter is 0 or smaller, the corresponding concept SDR's bit will be 0, else 1.
 
-This also shows why implications can not be represented by **SDRTuple(a,b)**: with conceptual interpolation **a** can now change for post-condition implications (and b for pre-condition implications), so post-condition implications have to store the SDR **b**, while pre-condition implications have to store **a** as SDR.
+This also shows why implications can not be represented by **SDRTuple(a,b)**: with conceptual interpolation **a** can now change for post-condition implications (and b for pre-condition implications), so post-condition implications have to store the SDR **b**, while pre-condition implications have to store **a** as SDR, to guarantee that they don't get "out of sync" with the concept's SDR.
