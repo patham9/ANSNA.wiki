@@ -5,7 +5,7 @@ as a reason for the happening satisfaction, OpenNARS introduces dependent variab
 <{left} --> [A1]>. :|:
 <{SELF} --> [satisfied]>. :|:
 |- (intersection then deduction)
-<(&/,(&|,<{left} --> [#1]>,<{sample} --> [#1]>)),+12) =/> <{SELF} --> [satisfied]>>.
+<(&/,<{left} --> [#1]>,<{right} --> [#1]>) =/> <{SELF} --> [satisfied]>>.
 ```
 
 In ANSNA dependent variables can be realized differently:
@@ -24,19 +24,19 @@ satisfied
 ```
 leading to hypothesis:
 ```
-(&|,1010110,1101100) =/> satisfied
+(&/,1010110,1101100) =/> satisfied
 ```
-specific version by or-ing the bits:
+specific version by or-ing the bits (permutation left out of the picture for now):
 ```
-(&|,sampleA1,leftA1) =/> satisfied
-(&|,1111110) =/> satisfied
+(&/,rightA1,leftA1) =/> satisfied
+(&/,1111110) =/> satisfied
 ```
 general version:
 ```
-(&|,sample$1,left$1) =/> satisfied
-(&|,xpspxsx) => satisfied
+(&/,right$1,left$1) =/> satisfied
+(&/,xpspxsx) => satisfied
 ```
-For a new ```c=(&|,a,b)``` to match the precondition of this implication:
+For a new ```c=(&/,a,b)``` to match the precondition of this implication:
 
 p needs to be 1 in b,
 
