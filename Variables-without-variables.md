@@ -29,12 +29,12 @@ leading to hypothesis:
 specific version by or-ing the bits (permutation left out of the picture for now):
 ```
 (&/,rightA1,leftA1) =/> satisfied
-(&/,1111110) =/> satisfied
+1111110 =/> satisfied
 ```
 general version:
 ```
 (&/,right$1,left$1) =/> satisfied
-(&/,xpspxsx) => satisfied
+xpspxsx =/> satisfied
 ```
 For a new ```c=(&/,a,b)``` to match the precondition of this implication:
 
