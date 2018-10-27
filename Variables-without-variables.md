@@ -33,7 +33,7 @@ specific version by or-ing the bits (permutation left out of the picture for now
 ```
 general version:
 ```
-(&/,right$1,left$1) =/> satisfied
+(&/,right#1,left#1) =/> satisfied
 xpspxsx =/> satisfied
 ```
 For a new ```c=(&/,a,b)``` to match the precondition of this implication:
