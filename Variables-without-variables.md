@@ -1,4 +1,4 @@
-To support identity mapping, that is, associating the common property between the right and left sample
+To support identity mapping, that is, as a special case, associating the common property between the right and left sample
 as a reason for the happening satisfaction, OpenNARS introduces dependent variables:
 ```
 <{right} --> [A1]>. :|:
