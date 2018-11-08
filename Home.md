@@ -35,10 +35,16 @@ Abduction:
 {Event b., Implication <a =/> b>.} |- Event a.
 {Event a!, Implication <a =/> b>.} |- Event b!
 
-Intersection:
-{Event a., Event b.} |- Event (&/,a,b).
+Intersection (Composition):
+{Event a., Event b., after(b,a)} |- Event (&/,a,b).
+{Event a., Event b., concurrent(b,a)} |- Event (&|,a,b)
+where concurrent and after are excluding each other:
+when the occurrence time of a and b is closer than Concurrent_MAX, concurrent(a,b) is true,
+else either after(b,a) or after(a,b) is true. 
 
-
+Identity (Decomposition):
+{Event a., Event b.} |- Event intersection(a,b). (using truth of a)
+{Event a., Event b.} |- Event difference(a,b).   (using truth of a)
 ```
 
 
