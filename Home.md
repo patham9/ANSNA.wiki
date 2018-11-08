@@ -36,8 +36,8 @@ Abduction:
 {Event a!, Implication <a =/> b>.} |- Event b!
 
 Intersection (Composition):
-{Event a., Event b., after(b,a)} |- Event (&/,a,b).
-{Event a., Event b., concurrent(b,a)} |- Event (&|,a,b)
+{Event a., Event b., after(b,a)} |- Event (&/,a,b).      (SDRTuple)
+{Event a., Event b., concurrent(b,a)} |- Event (&|,a,b)  (SDRSet/Union)
 where concurrent and after are excluding each other:
 when the occurrence time of a and b is closer than Concurrent_MAX, concurrent(a,b) is true,
 else either after(b,a) or after(a,b) is true. 
