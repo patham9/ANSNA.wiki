@@ -1,0 +1,21 @@
+Each concept has:
+
+- A name, being a SDR: https://github.com/patham9/ANSNA/wiki/SDR:-Input
+
+- A table of pre- and post-condition implications: https://github.com/patham9/ANSNA/wiki/Table:-Implication-Revision
+
+- And a FIFO for belief and goal events: https://github.com/patham9/ANSNA/wiki/FIFO:-Event-revision
+
+and has multiple responsibilities:
+
+1. To categorize incoming events by matching them to its SDR: https://github.com/patham9/ANSNA/wiki/SDR:-SDRInheritance-for-matching,-and-its-truth-value
+To become good representatives, concepts have to encode useful and stable aspects of a situation, conceptual interpolation helps here https://github.com/patham9/ANSNA/wiki/Concept:-Conceptual-Interpolation
+
+2. To support revision, prediction and explanation for native events, see Inference in https://github.com/patham9/ANSNA/wiki
+
+3. To extract commonalities and differences to an for temporal inference incoming events, see Inference in https://github.com/patham9/ANSNA/wiki
+
+4. Learning and revising preconditons and consequences by interacting with an for temporal inference incoming event.
+
+
+
