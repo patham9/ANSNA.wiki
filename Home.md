@@ -46,5 +46,4 @@ Identity (Decomposition):
 {Event a., Event b.} |- Event intersection(a,b). (using truth of a)
 {Event a., Event b.} |- Event difference(a,b).   (using truth of a)
 ```
-
-
+The Identity rules are new in ANSNA: they allow to selectively decompose complex structures. Different than OpenNARS ANSNA does not decompose structure piece by piece, dependent on the matching decompositional rules. Instead, it is always a comparison with another event that triggers a decomposition. A common color between a dog and a cat, the crooked nose one person has while the other person does not. Commonalities and differences between contextual relevant (currently processed) events.
