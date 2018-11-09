@@ -14,7 +14,7 @@ Since events can be goals, the knowledge ***a =/> b*** can also be used backward
 
 Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Cycle:-The-operating-cycle
 
-**Action**: A fixed procedure triggered by the derivation of a goal of high desire value that got processed in its concept.
+**Action**: A fixed procedure triggered by the derivation of a goal of high desire value that got processed in its concept, see https://github.com/patham9/ANSNA/wiki/Cycle:-Decision-Making 
 
 **Inference**:
 ```
