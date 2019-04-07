@@ -5,7 +5,7 @@ To encode perception input, ANSNA takes a practical approach that can fully take
 Using this model, perceiving objects is essentially a 3-step procedure:
 1. To answer "where", a perception system proposes potential positions of prototypes/objects.
 2. To answer "what", the perception system has to memoize and re-identify patterns that appeared at the proposed positions.
-3. Generate (id,position) event once both "where" and "what" have been resolved, where the confidence value can be modulated by the degree of the re-identification.
+3. Generate (id,position) event once both "where" and "what" have been resolved, where the truth value can be modulated by the degree of the re-identification.
 
 From that, ANSNA can naturally compose more complex events, from (nose,(3,1)) and (eye,(1,1)) it can compose (&|,(nose,(3,1)),(eye,(1,1)))
 
