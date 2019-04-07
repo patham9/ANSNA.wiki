@@ -16,4 +16,4 @@ While NARS allows for explicit relations that can describe relative locations of
 NARS can of course also encode that, but it's not taken as the only way to encode relationships while in ANSNA there is absolutely no distinction between "declarative description" and "procedural description". A description that cannot be conceived in terms of what ANSNA can perceive and manipulate in its environment is worthless to this system, in this system all knowledge is ultimatively grounded in sensorimotor experience.
 
 ## Philosophical similarities with NARS perception
-In ANSNA perception is Subjective and Active, but allows to incorporate proven ML methods to be utilized to generate (id,position) events, while OpenNARS sensory channel relies strictly on NARS principles to do that.
+In ANSNA perception is Subjective and Active, but allows to incorporate proven ML methods to be utilized to generate (id,position) events, while the OpenNARS sensory channels rely strictly on NARS principles to do that.
