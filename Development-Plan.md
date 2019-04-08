@@ -28,3 +28,7 @@ Expected capability:
 - Dealing with rich sensorimotor experience, much more than OpenNARS could handle.
 - Effective procedure learning, applicable for real autonomous systems.
 - Ability to learn useful conceptual representations.
+
+A short-term goal is to make ANSNA replicate OpenNARS's ability to learn Pong,
+to deal with more complex environments like TestChamber: https://www.youtube.com/watch?v=hAO1zRj2z9A
+and to learn temporal correlations and make predictions based on them in a similar fashion as OpenNARS demonstrates here: https://www.youtube.com/watch?v=TlxoZ64cVvQ
