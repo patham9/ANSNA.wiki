@@ -24,7 +24,7 @@ left to do is:
 - showing what ANSNA can do that other systems cannot! :)
 
 Expected capability: 
-- Dealing with rich sensorimotor experience, much more than OpenNARS could handle.
+- Dealing with rich sensorimotor experience, much richer than OpenNARS could handle.
 - Effective procedure learning, applicable for real autonomous systems.
 - Ability to learn useful conceptual representations.
 
