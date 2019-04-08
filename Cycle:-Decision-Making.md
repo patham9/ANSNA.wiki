@@ -6,7 +6,9 @@ They are registered using **ANSNA_RegisterOperation(SDR sdr, Action procedure)**
 # Decision Making Rule
 
 1. When a goal event gets taken out from the attention buffer, the event gets matched to the closest concept, and, sometimes, if possible, meaning no evidental overlap, and the same operation if it was motor-tagged ((&/,a,op1) can't revise with (&/,a,op2)), triggers a revision in the **goal_event** FIFO of concept a.
-2. The goal event, or instead the revised one in case that revision happened, if motor-tagged, determines the right  operation **(Op_i, Procedure_i)** stored in the system, and then the event gets projected to the current moment, leading to **TruthProjected**. Now we go through the **belief_event** FIFO of **a**, take the item **b** that was not motor-tagged with the highest confidence in regard to the current time and closest SDR (using projection and SDR_Inheritance), and calculate **TruthResult=Deduction(TruthProjected, Truth(b))**. If this truth value is above **DECISION_THRESHOLD**, the corresponding action **Procedure_i** gets called.
+2. The goal event, or instead the revised one in case that revision happened, if motor-tagged, determines the right  operation **(Op_i, Procedure_i)** stored in the system, and then the event gets projected to the current moment, leading to **TruthProjected**. Now we go through the **belief_event** FIFO of **a**, take the item **b** that was not motor-tagged with the highest confidence in regard to the current time and closest SDR (using projection and SDR_Inheritance), and calculate **TruthResult=Deduction(TruthProjected, Truth(b))**. If this truth value is above **DECISION_THRESHOLD**, the corresponding action **Procedure_i** gets called. 
+
+Note that OpenNARS does something very similar, this is essentially an adoption of the same principle to the SDR world. It will take some time to make the implementation compete with OpenNARS results as demonstrated in the following video: https://www.youtube.com/watch?v=hAO1zRj2z9A), 
 
 # Procedure Learning
 
