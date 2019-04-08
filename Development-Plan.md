@@ -18,10 +18,9 @@ A lot already has been implemented, including:
 - Conceptual interpolation
 
 left to do is:
-- implementing commonality and difference-based decomposition rules.
+- exploring commonality and difference-based decomposition rules.
 - investigating variables
 - making sure the entire picture is complete: https://github.com/patham9/ANSNA/wiki/System-Overview
-- resolving the remaining issues and making it run
 - showing what ANSNA can do that other systems cannot! :)
 
 Expected capability: 
