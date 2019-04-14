@@ -2,6 +2,10 @@ Each concept has:
 
 - A name, being a SDR: https://github.com/patham9/ANSNA/wiki/SDR:-Input
 
+- A Attention value, consisting of a priority and a durability value.
+
+- A Usage value, indicating when the concept was last used and how often it was used since its existence.
+
 - A table of pre- and post-condition implications that are essentially predictive links, specifying which concepts activate which others: https://github.com/patham9/ANSNA/wiki/Table:-Implication-Revision
 
 - And a FIFO for belief and goal events: https://github.com/patham9/ANSNA/wiki/FIFO:-Event-revision
