@@ -21,4 +21,4 @@ we iterate through all the bits, and keep track of the counts of the concepts th
 
 - {(b,2),(c,1),(a,1)}
 
-where b is the best match, its 1-bits were matched by 2 of the 1-bits by of the event, bit[2], bit[4].
+where b is the best match: its 1-bits were matched by 2 of the 1-bits by of the event, bit[2], bit[4].
