@@ -18,24 +18,24 @@ Overall working cycle example: https://github.com/patham9/ANSNA/wiki/Cycle:-The-
 
 **Inference**:
 ```
-Revision:
+Revision (Link growth):
 {Event a., Event a.} |- Event a.
 {Event a!, Event a!} |- Event a!
 {Implication <a =/> b>., Implication <a =/> b>.} |- Implication <a =/> b>.
 
-Deduction:
+Deduction (Prediction):
 {Event a., Implicatiom <a =/> b>.} |- Event b.
 {Event b!, Implication <a =/> b>.} |- Event a!
 SDRMatch (https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value)
 
-Induction:
+Induction (Link formation):
 {Event a., Event b.} |- Implication <a =/> b>.
 
-Abduction:
+Abduction (Retrospection):
 {Event b., Implication <a =/> b>.} |- Event a.
 {Event a!, Implication <a =/> b>.} |- Event b!
 
-Intersection (Composition):
+Intersection (Concept formation):
 {Event a., Event b., after(b,a)} |- Event (&/,a,b).      (SDRTuple)
 {Event a., Event b., concurrent(b,a)} |- Event (&|,a,b)  (SDRSet/Union)
 where concurrent and after are excluding each other:
