@@ -2,7 +2,7 @@ Each concept has:
 
 - A name, being a SDR: https://github.com/patham9/ANSNA/wiki/SDR:-Input
 
-- A table of pre- and post-condition implications (predictive links): https://github.com/patham9/ANSNA/wiki/Table:-Implication-Revision
+- A table of pre- and post-condition implications (predictive links), effectively specifying which concepts activate which others: https://github.com/patham9/ANSNA/wiki/Table:-Implication-Revision
 
 - And a FIFO for belief and goal events: https://github.com/patham9/ANSNA/wiki/FIFO:-Event-revision
 
