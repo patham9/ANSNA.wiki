@@ -17,15 +17,15 @@ Given that, and knowing that each bit-related statement has the same confidence 
 With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be defined as a tuple ```T_match=(f_match,c_match)``` with ```f_match:=|E_p|/|E_total|``` and ```c_match:=|E_total|/(|E_total|+1)```.
 
 
-If the incoming task S has truth value T_s, to apply the penalty of "treating it as P", the truth value of ```S_matched``` becomes ```deduction(T_match,T_s)```, which will then be used in the inference rule within the concept for deriving further tasks.
+If the event **E** has truth value **T_E**, to apply the penalty of "treating it as **C**", the truth value becomes **deduction(T_{match},T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
 
-This is motivated by the case:
+This is motivated by the following NAL-encoding:
 ```
-//P is allowed to lead to the derivation of X
-<P --> (/,derives,_,X)>.
-//S is a special case of P
-<S --> P>.
+//Event E is a instance of the pattern it encodes
+<E --> SDRE>. T_E
+//SDR_E is a special case of SDR_C
+<SDRE --> SDRC>. T_match
 |- Deduction
-//S is allowed to lead to the derivation of X
-<S --> (/,derives,_,X)>.
+//Event E is a instance of the pattern the concept encodes
+<{E} --> SDRC>.
 ```
