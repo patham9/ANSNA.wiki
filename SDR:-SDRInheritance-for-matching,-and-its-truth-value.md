@@ -23,7 +23,7 @@ This is motivated by the following NAL-encoding:
 ```
 //Event E is a instance of the pattern it encodes
 <E --> SDRE>. T_E
-//SDR_E is a special case of SDR_C
+//SDRE is a special case of SDRC
 <SDRE --> SDRC>. T_match
 |- Deduction
 //Event E is a instance of the pattern the concept encodes
