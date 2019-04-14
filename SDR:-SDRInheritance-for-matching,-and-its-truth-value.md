@@ -22,7 +22,7 @@ If the event **E** has truth value **T_E**, to apply the penalty of "treating it
 This is motivated by the following NAL-encoding:
 ```
 //Event E is a instance of the pattern it encodes
-<E --> SDRE>. T_E
+<{E} --> SDRE>. T_E
 //SDRE is a special case of SDRC
 <SDRE --> SDRC>. T_match
 |- Deduction
