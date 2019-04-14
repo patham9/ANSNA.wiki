@@ -19,13 +19,4 @@ With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be 
 
 If the event **E** has truth value **T_E**, to apply the penalty of "treating it as concept **C**", the truth value becomes **deduction(T_{match},T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
 
-This is motivated by the following NAL-encoding:
-```
-//Event E is a instance of the pattern it encodes
-<{E} --> SDRE>. T_E
-//SDRE is a special case of SDRC
-<SDRE --> SDRC>. T_match
-|- Deduction
-//Event E is a instance of the pattern the concept encodes
-<{E} --> SDRC>.
-```
+That is motived by that, if event **E** is a special case of the pattern it represents, **SDRE**, and **SDRE** is a special case of **SDRC**, as the match determined, we get **E --> SDRE** with truth value **T_E** and **SDRE --> SDRC** with truth value **T_{match}**. Using the deduction rule as specified in \cite{NAL}.
