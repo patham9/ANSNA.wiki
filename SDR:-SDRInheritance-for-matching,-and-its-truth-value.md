@@ -17,7 +17,7 @@ Given that, and knowing that each bit-related statement has the same confidence 
 With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be defined as a tuple ```T_match=(f_match,c_match)``` with ```f_match:=|E_p|/|E_total|``` and ```c_match:=|E_total|/(|E_total|+1)```.
 
 
-If the event **E** has truth value **T_E**, to apply the penalty of "treating it as **C**", the truth value becomes **deduction(T_{match},T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
+If the event **E** has truth value **T_E**, to apply the penalty of "treating it as concept **C**", the truth value becomes **deduction(T_{match},T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
 
 This is motivated by the following NAL-encoding:
 ```
