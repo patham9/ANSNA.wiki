@@ -1,6 +1,6 @@
-Matching new SDR-tasks to concepts is more difficult than in a Compound Term approach like OpenNARS where the concept can be uniquely determined by the task's term.
+Matching new SDR-events to concepts is more difficult than in a Compound Term approach like OpenNARS where the concept can be uniquely determined by the events's term.
 
-Tasks can match to multiple concepts in ANSNA. It would be expensive to evaluate the SDRInheritance: 
+Events can match to multiple concepts in ANSNA. It would be expensive to evaluate the SDRInheritance: 
 https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value
 for every concept in the system's memory. So somehow we want to try only these that are guaranteed to be a good match.
 
@@ -15,10 +15,10 @@ From the creation of these concepts in memory, the voting table array got update
 - bit[4]={a,b}
 - bit[5]={c}
 
-Now when task with SDR 01110 comes into the system (derived or input)
+Now when event with SDR 01110 comes into the system (derived or input)
 we iterate through all the bits, and keep track of the counts of the concepts that have a 1-bit there:
 resulting in the following result: 
 
 - {(b,2),(c,1),(a,1)}
 
-b is the best match, its 1-bits were matched by 2 of the 1-bits by of the task, bit[2], bit[4].
+b is the best match, its 1-bits were matched by 2 of the 1-bits by of the event, bit[2], bit[4].
