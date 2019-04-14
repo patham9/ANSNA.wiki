@@ -10,7 +10,7 @@ Let's define each 1-bit in the SDR to be a NAL-sentence with frequency 1 and con
 Each of these bits, at position ```i```, in ```S```, basically encode: ```<S --> (/,_,1_at,{i})>.```, or written differently: ```S_i = 1```
 
 By the definition of truth value, we know that a case of positive evidence for ```S --> P```, is, that
-something is in the intension of ```S``` and in the intension of ```P```.
+something is in the extension of ```S``` and in the extension of ```P```.
 This can be a certain term related to bit 5 being a 1-bit, like (/,_,1_at,{5}) is.
 We also know, that a case of negative evidence would be an element in the intension of P, that is not in the intension of S. 
 Given that, and knowing that each bit-related statement has the same confidence and frequency 1 or 0, we can define the set of positive evidence as: ```E_p:={i | P_i=S_i=1}``` and the set of negative evidence as: ```E_n:={i | S_i=1 and P_i=0}```.
