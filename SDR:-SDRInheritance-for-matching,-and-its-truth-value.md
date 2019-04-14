@@ -17,6 +17,6 @@ Given that, and knowing that each bit-related statement has the same confidence 
 With ```E_total:=union(E_p,E_s)```, the truth value of ```S --> P``` can now be defined as a tuple ```T_match=(f_match,c_match)``` with ```f_match:=|E_p|/|E_total|``` and ```c_match:=|E_total|/(|E_total|+1)```.
 
 
-If the event **E** has truth value **T_E**, to apply the penalty of "treating it as concept **C**", the truth value becomes **deduction(T_match,T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
+If the event **E** has truth value **T_E**, to apply the penalty of "treating it as concept **C**", the truth value becomes **SDR_Inheritance(S,P):=deduction(T_match,T_E)**, which will then be used in the inference rule within the concept for deriving further tasks.
 
 That is motived by that if event **E** is a special case of the pattern it is encoded by, **SDRE**, and **SDRE** is a special case of **SDRC**, as the match determined, so we have **E --> SDRE** with truth value **T_E** and **SDRE --> SDRC** with truth value **T_match**. Using the deduction rule as specified in \cite{NAL}, we end up with **E --> SDRC**, allowing to treat the event as if it would have the SDR SDRC.
