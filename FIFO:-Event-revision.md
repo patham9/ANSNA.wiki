@@ -11,7 +11,9 @@ This allows to resolve goal conflicts like in the following OpenNARS example:
 ```
 No execution is allowed to happen.
 
-A detail: Only revise with the closest FIFO element if the evidental base does not overlap, and additionally, if the occurrence time distance is small enough (say 100ms). This makes sure that the evidental bases don't fill up because of revising with events that don't contribute much because they occur at a distant time. So revision does not consider the events that are not about the same moment. For operation goal events, the truth value will be additionally projected to the current time, as to then decide whether to execute or not dependent on whether the truth expectation of the result will be above DECISION_THRESHOLD.
+A detail: Only revise with the closest FIFO element if the evidental base does not overlap, and only if the revised element when projected to the occurrence-time middle between both elements is higher than the premises's.
+
+For operation goal events, the truth value will be additionally projected to the current time, as to then decide whether to execute or not dependent on whether the truth expectation of the result will be above DECISION_THRESHOLD.
 
 To be consistent, the revision can also happen in the event FIFO, this make sure that two conflicting sensory signals
 ```
