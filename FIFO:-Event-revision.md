@@ -22,4 +22,4 @@ a. :|: %0.7%
 ```
 that happen concurrently, will be merged.
 
-Also: The event does not get back into attention buffer when revision happens, but the revised result does.
+Note: The event does not get back into attention buffer when revision happens, but the revised result does.
