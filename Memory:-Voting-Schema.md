@@ -1,4 +1,4 @@
-Matching new SDR-tasks to concepts is more difficult than in a "symbolic" approach like OpenNARS where the concept can be uniquely determined by the task's compound term.
+Matching new SDR-tasks to concepts is more difficult than in a Compound Term approach like OpenNARS where the concept can be uniquely determined by the task's compound term.
 
 Tasks can match to multiple concepts in ANSNA. It would be expensive to evaluate the SDRInheritance: 
 https://github.com/patham9/ANSNA/wiki/SDRInheritance-for-matching,-and-its-truth-value
