@@ -18,6 +18,6 @@ Of course, the revision can also happen in the belief event FIFO, this make sure
 a. :|: %0.3%
 a. :|: %0.7%
 ```
-that happen concurrently, will be merged.
+that happen concurrently, will be merged, allowing to deal with contradicting sensory information.
 
 Note: The event does not get back into attention buffer when revision happens, but the revised result does.
