@@ -13,9 +13,11 @@ To become good representatives, concepts have to encode useful and stable aspect
 
 2. To support revision, prediction and explanation for native events, see Inference in https://github.com/patham9/ANSNA/wiki
 
-3. To extract commonalities and differences to an for temporal inference incoming events, see Inference in https://github.com/patham9/ANSNA/wiki
+3. To decide how relevant what the concept encodes is currently.
 
-4. Learning and revising preconditons and consequences by interacting with an for temporal inference incoming event.
+4. To extract commonalities and differences to an for temporal inference incoming events, see Inference in https://github.com/patham9/ANSNA/wiki
+
+5. Learning and revising preconditons and consequences by interacting with an for temporal inference incoming event.
 
 
 
