@@ -1,6 +1,6 @@
-Each input **Event** consists of a **SDR ** with an assigned default **NAL truth value (f,c)** that represents an elementary unit of evidental support, and some default **Attention Value** containing the priority of the event.
+Each Event consists of a SDR with a NAL Truth Value, an Occurrence Time, and a Attention Value that consists of the priority of the event and a durability value that indicates the decay rate of the priority over time.
 
-A SDR is a large bit-vector with most bits being zero.
+A SDR is a large bit-vector with most bits being zero. In ANSNA all SDR's have the same length **n**.
 With a,b being SDR's:
 
 - SDRSet(a,b) is defined as bitwise_or(a,b).
