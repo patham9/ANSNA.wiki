@@ -13,9 +13,7 @@ No execution is allowed to happen.
 
 A detail: Only revise with the closest FIFO element if the evidental base does not overlap, and only if the revised element when projected to the occurrence-time middle between both elements is higher than the premises's.
 
-For operation goal events, the truth value will be additionally projected to the current time, as to then decide whether to execute or not dependent on whether the truth expectation of the result will be above DECISION_THRESHOLD.
-
-To be consistent, the revision can also happen in the event FIFO, this make sure that two conflicting sensory signals
+Of course, the revision can also happen in the belief event FIFO, this make sure that two conflicting sensory signals
 ```
 a. :|: %0.3%
 a. :|: %0.7%
