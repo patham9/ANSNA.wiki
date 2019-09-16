@@ -1,3 +1,6 @@
+TODO decide which treatment is better, what this page describes, or what I worked out in Shenzhen: https://user-images.githubusercontent.com/8284677/64956756-dacd2d00-d87a-11e9-87e3-77808dfcd3b8.jpg
+
+
 To support identity mapping, that is, as a special case, associating the common property between the right and left sample
 as a reason for the happening satisfaction, OpenNARS introduces dependent variables:
 ```
