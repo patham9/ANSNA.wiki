@@ -7,7 +7,7 @@ as a reason for the happening satisfaction, OpenNARS introduces dependent variab
 <{right} --> [A1]>. :|:
 <{left} --> [A1]>. :|:
 <{SELF} --> [satisfied]>. :|:
-|- (intersection then deduction)
+|- (intersection then induction)
 <(&/,<{left} --> [#1]>,<{right} --> [#1]>) =/> <{SELF} --> [satisfied]>>.
 ```
 
